@@ -3,7 +3,7 @@ module thangved.com/zlib-codec-server
 go 1.26.0
 
 require (
-	go.temporal.io/api v1.64.4
+	go.temporal.io/api v1.64.6
 	go.temporal.io/sdk v1.53.0
 )
 
